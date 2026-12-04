@@ -1,0 +1,56 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Local model and Hugging Face cache
+.cache/
+huggingface/
+.transformers_cache/
+
+# Generated vector indexes and local databases
+*.faiss
+*.index
+*.pkl
+*.pickle
+faiss_index/
+vector_store/
+vectorstore/
+chroma_db/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep source PDF knowledge-base files trackable by default.
+# Uncomment the following lines only if you intentionally want to ignore all PDFs:
+# *.pdf
